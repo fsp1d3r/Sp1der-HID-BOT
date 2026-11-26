@@ -17,7 +17,7 @@ no QR/XO/clock and no BLE HID. The WiFi radio exists only to host the control pa
 
 ## Access
 
-- AP SSID: `Fsp1d3r-LAB`
+- AP SSID: `Fsp1d3r`
 - AP password: `h1dattack`
 - Control page: `http://192.168.4.1`
 
