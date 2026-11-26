@@ -172,7 +172,6 @@ sketch also auto-starts from the IDE.
 
 - `esp32-hid-only.ino` — AP, web routes, HID executor, queue, USB setup, touch, menu
 - `web_ui.h` — embedded offline control page
-- 
 - `display_ui.h` — OLED layer, boot splash, animations, watermark, 3-tap menu
 - `animations.h` + `*_frame_*.h` — the 10 animation sets
 - `text_util.h` — UTF-8/ASCII helpers
