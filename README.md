@@ -1,4 +1,4 @@
-# ESP32-S3 fsp1d3r HID — Fsp1d3r-LAB (fsp1d3r)
+# ESP32-S3 fsp1d3r HID BOT — (fsp1d3r)
 
 Lean, offline firmware for **authorized** HID testing on your own hardware/lab.
 
